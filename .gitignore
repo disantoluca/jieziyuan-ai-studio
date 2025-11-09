@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+config.env
+
+# Generated content
+generated_panels/
+asset_cards/
+*.log
+
+# API Keys (IMPORTANT!)
+*api_key*
+*API_KEY*
+*.key
+
+# Test outputs
+test_output/
+temp/
+tmp/
+
+# macOS
+.DS_Store
